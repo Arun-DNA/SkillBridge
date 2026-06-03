@@ -1,0 +1,177 @@
+.page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.searchRow {
+  padding: 12px 24px 0;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 14px;
+  color: var(--text);
+  font-size: 13px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.searchInput:focus { border-color: var(--border2); }
+.searchInput::placeholder { color: var(--muted); }
+
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  padding: 16px 24px 24px;
+  overflow: hidden;
+}
+
+/* FEED */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  transition: all 0.15s;
+}
+.tab:hover { color: var(--text); }
+.tabActive { background: var(--bg4) !important; color: var(--text) !important; font-weight: 500; }
+
+.filters {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.chip {
+  padding: 5px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  background: var(--surface);
+  font-family: var(--font-body);
+  transition: all 0.15s;
+}
+.chip:hover:not(.chipActive) { border-color: var(--border2); color: var(--text); }
+.chipActive { background: rgba(108,99,255,0.15); border-color: rgba(108,99,255,0.35); color: var(--accent2); }
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding-right: 4px;
+  flex: 1;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px;
+  text-align: center;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.panelHead {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panelTitle {
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.seeAll { font-size: 11px; color: var(--accent2); }
+
+/* Points */
+.ptsBody { padding: 14px 16px; }
+.ptsBig { font-family: var(--font-head); font-size: 34px; font-weight: 800; color: var(--gold); line-height: 1; }
+.ptsSub { font-size: 11px; color: var(--muted); margin: 4px 0 12px; }
+.barWrap { background: var(--bg4); border-radius: 20px; height: 5px; margin-bottom: 5px; overflow: hidden; }
+.bar { height: 100%; background: linear-gradient(90deg, var(--accent), var(--pink)); border-radius: 20px; transition: width 0.5s ease; }
+.barHint { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-bottom: 12px; }
+
+.economy { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.econItem { background: var(--bg4); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px 8px; text-align: center; }
+.econVal { font-size: 14px; font-weight: 700; }
+.earn { color: var(--green); }
+.spend { color: var(--coral); }
+.econLabel { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+/* Leaderboard mini */
+.lbRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.lbRow:last-child { border-bottom: none; }
+.lbRow:hover { background: var(--surface2); }
+
+.lbRank { font-family: var(--font-head); font-size: 13px; font-weight: 700; width: 22px; text-align: center; flex-shrink: 0; }
+.lbInfo { flex: 1; }
+.lbName { font-size: 13px; font-weight: 500; color: var(--text); }
+.lbSkills { font-size: 11px; color: var(--muted); }
+.lbPts { font-size: 13px; font-weight: 600; color: var(--gold); }
+.lbMe { color: var(--accent2) !important; }
